@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DDG → Google",
+  "version": "1.1",
+  "content_scripts": [
+    {
+      "matches": ["*://duckduckgo.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
